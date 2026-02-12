@@ -1,2 +1,7 @@
 /agents/
 /Context
+./.gitignore
+/.venv
+/data
+workflow.md
+/src/__pycache__
